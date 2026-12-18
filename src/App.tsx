@@ -26,7 +26,7 @@ import {
 const logoPath = `${import.meta.env.BASE_URL}logo-atlas-fit-studio.png`;
 
 const heroImage =
-  'https://images.pexels.com/photos/34756712/pexels-photo-34756712.jpeg?auto=compress&cs=tinysrgb&h=1200&w=1800';
+  'https://images.pexels.com/photos/13896067/pexels-photo-13896067.jpeg?auto=compress&cs=tinysrgb&h=1000&w=1600';
 
 const navItems = [
   { label: 'Accueil', href: '#accueil' },
@@ -214,7 +214,7 @@ function App() {
 
             <div className="hero-visual">
               <div className="hero-image-wrap">
-                <img src={heroImage} alt="Athlète en plein entraînement dans un studio de fitness" />
+                <img src={heroImage} alt="Athlète masculin en plein entraînement dans une salle de sport sombre" loading="eager" decoding="async" />
                 <div className="hero-image-overlay" />
                 <div className="hero-image-label"><span className="pulse-dot" /> Train with purpose</div>
               </div>
