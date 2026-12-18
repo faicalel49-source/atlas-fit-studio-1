@@ -23,7 +23,7 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 
-const logoPath = `${import.meta.env.BASE_URL}logo-atlas-fit-studio.png.png`;
+const logoPath = `${import.meta.env.BASE_URL}logo-atlas-fit-studio.png`;
 
 const heroImage =
   'https://images.pexels.com/photos/34756712/pexels-photo-34756712.jpeg?auto=compress&cs=tinysrgb&h=1200&w=1800';
