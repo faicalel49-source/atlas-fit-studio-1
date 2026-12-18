@@ -12,7 +12,6 @@ import {
   Menu,
   MessageCircle,
   Phone,
-  Play,
   ShieldCheck,
   Sparkles,
   Target,
@@ -205,11 +204,6 @@ function App() {
                   Nous contacter <ArrowDownRight size={17} />
                 </a>
               </div>
-              <div className="hero-metrics">
-                <div><strong>06</strong><span>jours<br />sur 7</span></div>
-                <div><strong>01</strong><span>lieu<br />d’exception</span></div>
-                <div><strong>∞</strong><span>objectifs<br />possibles</span></div>
-              </div>
             </div>
 
             <div className="hero-visual">
@@ -218,15 +212,12 @@ function App() {
                 <div className="hero-image-overlay" />
                 <div className="hero-image-label"><span className="pulse-dot" /> Train with purpose</div>
               </div>
-              <div className="hero-side-note">
-                <span>01 / 05</span>
-                <span className="vertical-rule" />
-                <span>Atlas Fit<br />Studio</span>
-              </div>
-              <div className="play-card">
-                <span className="play-icon"><Play size={14} fill="currentColor" /></span>
-                <span>Découvrir<br />l’expérience</span>
-              </div>
+            </div>
+
+            <div className="hero-metrics">
+              <div><strong>06</strong><span>jours<br />sur 7</span></div>
+              <div><strong>01</strong><span>lieu<br />d’exception</span></div>
+              <div><strong>∞</strong><span>objectifs<br />possibles</span></div>
             </div>
           </div>
           <a href="#a-propos" className="scroll-cue" aria-label="Voir à propos"><span /> Faire défiler</a>

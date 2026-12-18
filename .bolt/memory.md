@@ -17,11 +17,12 @@
 
 ## Visual design & UX direction
 
-- Palette : bleu foncé/électrique, blanc, gris, avec fond noir/anthracite dominant.
+- Palette : bleu foncé/électrique, blanc, gris, fond noir/anthracite dominant.
 - Logo local (`logo-atlas-fit-studio.png`) comme identité — ne pas modifier ; photos fitness réelles (Pexels) pour salle, coaching, accessoires.
-- Hero « premium » : photo d'athlète masculin en effort dans une salle sombre, éclairage dramatique, reflets bleu électrique subtils, overlay sombre multi-niveaux pour lisibilité du texte ; split layout desktop, cadrage mobile optimisé (titre et CTA toujours visibles).
+- Hero : composition verticale épurée — bloc titre + CTA en haut, puis une seule grande photo panoramique de salle de sport en pleine largeur avec léger overlay sombre pour lisibilité. Pas d'image collée sur le côté ni éléments flottants superflus.
+- Après l'image hero : repères/badges de studio (stats ou points forts).
 - Layout : sections pleine largeur, cartes pour services et produits, CTA (« Découvrir nos services », « Nous contacter »).
-- Menu mobile responsive (hamburger) ; navigation ancres fluide ; performance et responsive prioritaires (images optimisées).
+- Menu mobile responsive (hamburger) ; navigation ancres fluide ; performance et responsive prioritaires (images optimisées, cadrage mobile : titre et CTA toujours visibles).
 - Formulaire avec confirmation visible côté client.
 
 ## Decisions, constraints & rationale
@@ -29,7 +30,7 @@
 - Stack : Vite + React + Tailwind + lucide-react (conforme aux instructions globales de `.bolt/prompt`, non restatées ici).
 - Page unique à sections : adapté à une vitrine simple et à la navigation fluide demandée.
 - Prix en MAD affichés directement ; pas de logique e-commerce réelle.
-- Hero retravaillé avec image d'athlète premium + overlay sombre conservant l'identité bleu/noir ; textes français et logo inchangés.
+- Hero passé d'un split layout à un flux vertical à image unique, sur demande utilisateur (style épuré) ; identité bleu/noir, logo et textes français conservés.
 - Compilation et vérification de types passées ; icônes inutilisées retirées pour propreté du code.
 
 ## Open questions & assumptions
